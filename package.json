@@ -32,8 +32,12 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/WYRE-AI/mcpgw-cli.git"
+    "url": "git+https://github.com/WYRE-AI/mcpgw-cli.git"
   },
+  "bugs": {
+    "url": "https://github.com/WYRE-AI/mcpgw-cli/issues"
+  },
+  "homepage": "https://github.com/WYRE-AI/mcpgw-cli#readme",
   "dependencies": {
     "picocolors": "^1.1.1"
   },
